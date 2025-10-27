@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Quiz 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Welcome Screen -->
+  <div id="welcome-screen" class="screen welcome">
+    <div>
+      <h1>Welcome to the Mini Quiz 💖</h1>
+      <p>Made with love by your Pitsini</p>
+      <button class="start-btn">Start</button>
+    </div>
+  </div>
+
+  <!-- Quiz Screen -->
+  <div id="quiz-screen" class="screen quiz hidden">
+    <div>
+      <h2>Mini Quiz</h2>
+      <div id="quizBox" class="quiz-box">
+        <h1>What is my favorite thing about you?</h1>
+      </div>
+    </div>
+  </div>
+
+  <!-- Final Screen -->
+  <div id="final-screen" class="screen final hidden">
+    <h1>YES I LOVE EVERYTHING ABOUT YOU Matakia mou! 💖</h1>
+    <button class="next-btn" id="toIntro">NEXT</button>
+  </div>
+
+  <!-- Intro to Reasons -->
+  <div id="intro-screen" class="screen intro hidden">
+    <h1>5 REASONS WHY I WOULD BE A GOOD BF! 💘<br>BY ME!</h1>
+    <button class="next-btn" id="toReasons">Start ➜</button>
+  </div>
+
+  <!-- Reasons Screen -->
+  <div id="reasons-screen" class="screen reasons hidden">
+    <h2 id="reasonText">Reason 1</h2>
+    <img id="reasonImg" class="reason-img" src="" alt="">
+    <button class="next-btn" id="nextReasonBtn">Next ➜</button>
+  </div>
+
+  <!-- Love Letter Intro -->
+  <div id="love-intro" class="screen love-intro hidden">
+    <h1>(BUT THAT'S NOT ALL) 💞</h1>
+    <button class="next-btn" id="toLoveLetter">Next ➜</button>
+  </div>
+
+  <!-- Love Letter Screen -->
+  <div id="love-letter-screen" class="screen love-letter hidden">
+    <h2>My Love Letter to You 💌</h2>
+    <button class="next-btn" id="startReading">START READING</button>
+    <p id="loveText" class="hidden"></p>
+    <button class="next-btn hidden" id="nextToFinal">Next ➜</button>
+  </div>
+
+  <!-- Final Question Screen -->
+  <div id="question-screen" class="screen question hidden">
+    <h1>WILL YOU BE MY GIRLFRIEND? 💖</h1>
+    <div class="choices">
+      <button id="yesBtn" class="next-btn">YES 💘</button>
+      <button id="noBtn" class="next-btn">NO 😢</button>
+    </div>
+  </div>
+
+  <!-- Outcome Screens -->
+  <div id="yes-screen" class="screen final hidden yes-celebration">
+  <canvas id="fireworksCanvas"></canvas>
+  <div class="celebration-content">
+    <h1>WOOHOO SHE SAID YES!!!!!!!!!!!!!!!!!!!!!!!!!! 🎉</h1>
+    <p>I PROMISE I WON'T DISAPPOINT YOU MY LOVE! 💖</p>
+    <!-- You can add your own images here -->
+    <!-- Example:
+      <img src="yourphoto1.png" alt="us" class="celebration-img">
+      <img src="yourphoto2.png" alt="love" class="celebration-img">
+    -->
+      <img src="myphoto1.png" alt="us" class="celebration-img">
+      <img src="myphoto2.jpg" alt="love" class="celebration-img">
+  </div>
+</div>
+
+
+  <div id="no-screen" class="screen final hidden sad">
+    <h1>Oh ok... I understand 💔<br>I will wait as long as it takes for you to be ready, my love.</h1>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
